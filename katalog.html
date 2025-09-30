@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Natura - Косметика премиум класса</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Arizonia&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="global-styles.css">
+    <link rel="stylesheet" href="katalog.css">
+  
+</head>
+<body>
+
+    <header>
+        <div class="container header-content">
+            <a href="#" class="logo">EN</a>
+            <nav>
+                <ul>
+                     <li><a href="menu.html">Главная</a></li>
+                    <li><a href="katalog.html">Каталог</a></li>
+                    <li><a href="аbоut.html">О нас</a></li>
+                    <li><a href="avtorization.html">вход/регистрация</a></li>
+                    <li><a href="lk.html">личный кабинет</a></li>
+                </ul>
+            </nav>
+           
+        </div>
+    </header>
+    
+    <div class="container-wrapper"> 
+
+        <div class="container">
+            <aside class="sidebar">
+
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Поиск...">
+                </div>
+
+                <div class="filter-section">
+                    <div class="filter-title">Категории</div>
+                    <ul class="filter-options" id="categoryFilter">
+                        <li><label><input type="checkbox" name="category" value="Уход за лицом" checked> Уход за лицом</label></li>
+                        <li><label><input type="checkbox" name="category" value="Уход за телом" checked> Уход за телом</label></li>
+                        <li><label><input type="checkbox" name="category" value="Макияж" checked> Макияж</label></li>
+                        <li><label><input type="checkbox" name="category" value="Парфюмерия" checked> Парфюмерия</label></li>
+                    </ul>
+                </div>
+                
+
+                <div class="filter-section">
+                    <div class="filter-title">Цена</div>
+                    <ul class="filter-options">
+                        <li><label><input type="checkbox" name="price" value="0-500"> До 500 ₽</label></li>
+                        <li><label><input type="checkbox" name="price" value="500-1000"> 500–1000 ₽</label></li>
+                        <li><label><input type="checkbox" name="price" value="1000-2000"> 1000–2000 ₽</label></li>
+                        <li><label><input type="checkbox" name="price" value="2000+"> От 2000 ₽</label></li>
+                    </ul>
+                </div>
+
+                <div class="filter-section">
+                    <div class="filter-title">Тип кожи</div>
+                    <ul class="filter-options">
+                        <li><label><input type="checkbox" name="skin-type" value="Жирная" checked> Жирная</label></li>
+                        <li><label><input type="checkbox" name="skin-type" value="Сухая" checked> Сухая</label></li>
+                               </ul>
+                </div>
+            </aside>
+            
+            <main class="main-content">
+                <h1>Каталог косметики</h1>
+                <div class="products-grid" id="productsContainer"></div>
+                <div class="load-more-container">
+                    <a class="load-more-btn" onclick="loadMoreProducts()">Показать еще</a>
+                </div>
+            </main>
+        </div>
+
+        <div class="cart-icon" onclick="toggleCart()">
+             <span id="cartCounter">0</span>
+        </div>
+        
+
+        <div class="cart-page" id="cartPage">
+            <div class="cart-header">
+                <h2>Ваш заказ</h2>
+                <button class="close-cart" onclick="toggleCart()"></button>
+            </div>
+            <div class="cart-body" id="cartItems"></div>
+            <div class="cart-total">
+                <div style="display: flex; justify-content: space-between; margin-bottom: 20px;">
+                    <span>Итого:</span>
+                    <span id="cartTotal">0 ₽</span>
+                </div>
+                <button class="checkout-btn"><a href="zakaz.html">Оформить покупку</a></button>
+            </div>
+        </div>   </div>
+
+
+     
+     <footer>
+        <div class="container-footer">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="logo">
+                    <p>EN</p></div>
+                    <p>Натуральная косметика премиум класса для вашей красоты и здоровья. Бережно ухаживаем за вашей кожей с 2010 года.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-telegram-plane"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>О нас</h3>
+                    <ul>
+                        <li><a href="#">История бренда</a></li>
+                        <li><a href="#">Наша философия</a></li>
+                        <li><a href="#">Производство</a></li>
+                        <li><a href="#">Вакансии</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Помощь</h3>
+                    <ul>
+                        <li><a href="#">Доставка и оплата</a></li>
+                        <li><a href="#">Возврат и обмен</a></li>
+                        <li><a href="#">Вопросы и ответы</a></li>
+                        <li><a href="#">Консультация специалиста</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Контакты</h3>
+                    <ul>
+                        <li><a href="tel:+78001234567">8 (800) 123-45-67</a></li>
+                        <li><a href="mailto:info@natura.com">info@en.com</a></li>
+                        <li>Москва, ул. Косметическая, 15</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 EN Cosmetics. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="katalog.js"></script>
+    
+</body>
+</html> 

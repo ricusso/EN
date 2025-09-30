@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Natura - Косметика премиум класса</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Arizonia&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="global-styles.css">
+    <link rel="stylesheet" href="avtorization.css">
+  
+</head>
+<body>
+
+    <header>
+        <div class="container header-content">
+            <a href="#" class="logo">EN</a>
+            <nav>
+                <ul>
+                    <li><a href="menu.html">Главная</a></li>
+                    <li><a href="katalog.html">Каталог</a></li>
+                    <li><a href="аbоut.html">О нас</a></li>
+                    <li><a href="avtorization.html">вход/регистрация</a></li>
+                     <li><a href="lk.html">личный кабинет</a></li>
+                </ul>
+            </nav>
+           
+        </div>
+    </header>
+
+
+
+
+    <div class="containerregistr">
+        <div class="registration-card">
+        
+            <h1>Регистрация</h1>
+            
+            <form id="registrationForm">
+                <div class="form-group">
+                    <label for="firstName">Имя</label>
+                    <input type="text" id="firstName" name="firstName" required>
+                    <div class="error-message" id="firstNameError">Пожалуйста, введите ваше имя</div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="lastName">Фамилия</label>
+                    <input type="text" id="lastName" name="lastName" required>
+                    <div class="error-message" id="lastNameError">Пожалуйста, введите вашу фамилию</div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                    <div class="error-message" id="emailError">Пожалуйста, введите корректный email</div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Телефон (необязательно)</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+7 (XXX) XXX-XX-XX">
+                    <div class="error-message" id="phoneError">Пожалуйста, введите корректный номер телефона</div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="birthdate">Дата рождения</label>
+                    <input type="date" id="birthdate" name="birthdate">
+                    <div class="error-message" id="birthdateError">Вы должны быть старше 16 лет</div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="gender">Пол (необязательно)</label>
+                    <select id="gender" name="gender">
+                        <option value="">Не указывать</option>
+                        <option value="female">Женский</option>
+                        <option value="male">Мужской</option>
+                        <option value="other">Другой</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Пароль</label>
+                    <input type="password" id="password" name="password" required>
+                    <span class="password-toggle" id="togglePassword">👁️</span>
+                    <div class="error-message" id="passwordError">Пароль должен содержать не менее 8 символов, включая цифры и буквы</div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="confirmPassword">Подтвердите пароль</label>
+                    <input type="password" id="confirmPassword" name="confirmPassword" required>
+                    <div class="error-message" id="confirmPasswordError">Пароли не совпадают</div>
+                </div>
+                
+                <div class="formic">
+                   
+                        <input class="check" type="checkbox" name="newsletter" checked> Подписаться на рассылку о новых продуктах и специальных предложениях
+                  
+                </div>
+                
+                <button type="submit" class="btn">Зарегистрироваться</button>
+            </form>
+            
+            <div class="login-link">
+                Уже есть аккаунт? <a href="vhod.html">Войти</a>
+            </div>
+            
+            <div class="benefits">
+                <h3>Преимущества регистрации:</h3>
+                <ul>
+                    <li>Доступ к эксклюзивным предложениям</li>
+                    <li>История заказов и быстрый повторный заказ</li>
+                    <li>Персональные рекомендации по уходу</li>
+                    <li>Бонусы за покупки</li>
+                    <li>Участие в программе лояльности</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    
+     
+     <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="logo">
+                    <p>EN</p></div>
+                    <p>Натуральная косметика премиум класса для вашей красоты и здоровья. Бережно ухаживаем за вашей кожей с 2010 года.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-telegram-plane"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>О нас</h3>
+                    <ul>
+                        <li><a href="#">История бренда</a></li>
+                        <li><a href="#">Наша философия</a></li>
+                        <li><a href="#">Производство</a></li>
+                        <li><a href="#">Вакансии</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Помощь</h3>
+                    <ul>
+                        <li><a href="#">Доставка и оплата</a></li>
+                        <li><a href="#">Возврат и обмен</a></li>
+                        <li><a href="#">Вопросы и ответы</a></li>
+                        <li><a href="#">Консультация специалиста</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Контакты</h3>
+                    <ul>
+                        <li><a href="tel:+78001234567">8 (800) 123-45-67</a></li>
+                        <li><a href="mailto:info@natura.com">info@en.com</a></li>
+                        <li>Москва, ул. Косметическая, 15</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 EN Cosmetics. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="avtorization.js"></script>
+    
+</body>
+</html>

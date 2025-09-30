@@ -1,0 +1,332 @@
+@import url('global-styles.css');
+
+/* ===== СТРАНИЦА РЕГИСТРАЦИИ ===== */
+
+.containerregistr {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 140px);
+    padding: 40px 20px;
+    background: linear-gradient(135deg, var(--primary-light) 0%, rgba(255, 255, 255, 0.9) 100%);
+}
+
+.registration-card {
+    background: var(--white);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-hover);
+    width: 100%;
+    max-width: 800px;
+    padding: 50px;
+    position: relative;
+    overflow: hidden;
+}
+
+.registration-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 6px;
+    background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+}
+
+.registration-card h1 {
+    text-align: center;
+    color: var(--text-color);
+    margin-bottom: 40px;
+    font-weight: 700;
+    font-size: 2.2rem;
+    position: relative;
+}
+
+.registration-card h1::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 3px;
+    background: var(--primary-color);
+    border-radius: 2px;
+}
+
+/* Формы */
+.form-group {
+    margin-bottom: 25px;
+    position: relative;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--text-color);
+    font-size: 0.95rem;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 16px 20px;
+    border: 2px solid var(--medium-gray);
+    border-radius: var(--border-radius-small);
+    font-size: 1rem;
+    font-family: var(--font-primary);
+    transition: var(--transition-fast);
+    background: var(--white);
+    color: var(--text-color);
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(156, 0, 62, 0.1);
+    background: var(--white);
+}
+
+.form-group input::placeholder {
+    color: var(--text-light);
+}
+
+/* Сообщения об ошибках */
+.error-message {
+    color: #e74c3c;
+    font-size: 0.85rem;
+    margin-top: 8px;
+    display: none;
+    font-weight: 500;
+}
+
+.error-message.show {
+    display: block;
+}
+
+/* Переключатель пароля */
+.password-toggle {
+    position: absolute;
+    right: 20px;
+    top: 45px;
+    cursor: pointer;
+    color: var(--text-light);
+    font-size: 1.2rem;
+    transition: var(--transition-fast);
+}
+
+.password-toggle:hover {
+    color: var(--primary-color);
+}
+
+/* Чекбокс */
+.formic {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 30px;
+    gap: 12px;
+}
+
+.check {
+    width: 20px;
+    height: 20px;
+    margin: 0;
+    accent-color: var(--primary-color);
+    cursor: pointer;
+}
+
+.formic label {
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: var(--text-light);
+    cursor: pointer;
+}
+
+/* Кнопка */
+.registration-card .btn {
+    width: 100%;
+    padding: 18px 24px;
+    border: none;
+    border-radius: var(--border-radius-small);
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+    color: var(--white);
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: var(--transition);
+    margin-top: 10px;
+    box-shadow: var(--shadow);
+}
+
+.registration-card .btn:hover {
+    background: linear-gradient(135deg, var(--primary-dark), var(--primary-color));
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-hover);
+}
+
+/* Ссылка на вход */
+.login-link {
+    text-align: center;
+    margin-top: 30px;
+    color: var(--text-light);
+    font-size: 1rem;
+}
+
+.login-link a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 600;
+    transition: var(--transition-fast);
+}
+
+.login-link a:hover {
+    color: var(--primary-dark);
+    text-decoration: underline;
+}
+
+/* Преимущества */
+.benefits {
+    margin-top: 40px;
+    padding-top: 30px;
+    border-top: 2px solid var(--light-gray);
+}
+
+.benefits h3 {
+    color: var(--text-color);
+    margin-bottom: 20px;
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+.benefits ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.benefits li {
+    position: relative;
+    padding-left: 30px;
+    color: var(--text-light);
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.benefits li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: var(--primary-color);
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+/* Адаптивность */
+@media (max-width: 800px) {
+    .containerregistr {
+        padding: 20px 15px;
+    }
+    
+    .registration-card {
+        padding: 40px 30px;
+    }
+    
+    .registration-card h1 {
+        font-size: 1.8rem;
+    }
+    
+    .benefits ul {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .registration-card {
+        padding: 30px 20px;
+    }
+    
+    .registration-card h1 {
+        font-size: 1.6rem;
+    }
+    
+    .form-group input,
+    .form-group select {
+        padding: 14px 16px;
+    }
+    
+    .password-toggle {
+        right: 16px;
+        top: 42px;
+    }
+    
+    .registration-card .btn {
+        padding: 16px 20px;
+        font-size: 1rem;
+    }
+}
+
+/* Анимации */
+.registration-card {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Состояния валидации */
+.form-group.error input,
+.form-group.error select {
+    border-color: #e74c3c;
+    box-shadow: 0 0 0 3px rgba(231, 76, 60, 0.1);
+}
+
+.form-group.success input,
+.form-group.success select {
+    border-color: #27ae60;
+    box-shadow: 0 0 0 3px rgba(39, 174, 96, 0.1);
+}
+
+/* Индикатор силы пароля */
+.password-strength {
+    margin-top: 8px;
+    height: 4px;
+    background: var(--light-gray);
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.password-strength-bar {
+    height: 100%;
+    width: 0%;
+    transition: var(--transition);
+    border-radius: 2px;
+}
+
+.password-strength-bar.weak {
+    background: #e74c3c;
+    width: 33%;
+}
+
+.password-strength-bar.medium {
+    background: #f39c12;
+    width: 66%;
+}
+
+.password-strength-bar.strong {
+    background: #27ae60;
+    width: 100%;
+}
